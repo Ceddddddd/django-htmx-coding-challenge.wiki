@@ -14,7 +14,7 @@ Please fix these two issues.
 
 Now have a look at the user model. There is a field which is called occupation. We want the user to be able to update this field as well. Add the field to the form and make sure everything works as expected.
 
-✓ The reason the update form doesn't work was because the hx-swaps in the form is pointing into non-existent element ID and the multiswap is pointing into outerHTML so i changed it into innerHTML, after it was successfully dynamically rendered i ensure the occupation is being updated by checking django's built-in admin panel
+✓ The reason the update form doesn't work was because the hx-swaps in the form is pointing into non-existent element ID and the multiswap is pointing into outerHTML so i changed it into innerHTML, Then it was dynamically rendered and I ensure the occupation is being updated by checking django's built-in admin panel
 
 ### 3. Invite User Feature
 Now it is time to develop a whole new feature. We want to enable the user to invite other users to the web application.
@@ -31,4 +31,4 @@ Out of scope:
 Sending the email
 Building the "Accept Invitation" view and logic
 
-✓ What would i recommend for additional feature in this area is an Automated follow-up emails and would say thank you if the recipient replies or clicked the link. If i were given the task for additional feature i would integrate it with LLM
+✓ What would i recommend for additional feature in this area is an Automated follow-up emails and an Automated thank you if the recipient replies or clicked the link. If i were given the task for this additional feature i would integrate it with LLM
